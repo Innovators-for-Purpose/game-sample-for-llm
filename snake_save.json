@@ -1,0 +1,46 @@
+{
+    "game": "snake",
+    "version": "1.0",
+    "timestamp": "2026-03-30T14:12:55Z",
+  
+    "board": {
+      "width": 20,
+      "height": 20,
+      "cellSize": 16
+    },
+  
+    "gameState": {
+      "score": 14,
+      "tick": 382,
+      "elapsedTime": 95.4,
+      "isAlive": true,
+      "isPaused": false,
+      "speed": 6
+    },
+  
+    "snake": {
+      "direction": "right",
+      "pendingGrowth": 1,
+      "body": [
+        { "x": 10, "y": 8 },
+        { "x": 9, "y": 8 },
+        { "x": 8, "y": 8 },
+        { "x": 7, "y": 8 }
+      ]
+    },
+  
+    "food": {
+      "x": 15,
+      "y": 12,
+      "type": "normal"
+    },
+  
+    "rng": {
+      "seed": 48291033
+    },
+  
+    "settings": {
+      "wrapWalls": false,
+      "difficulty": "normal"
+    }
+  }
